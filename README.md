@@ -4,7 +4,9 @@ Repository for Eliza McHale's Data Science Honors Thesis Class of Spring 2027 at
 # Advisor 
 Shreeharsh Kelkar
 
+# Project
 This repository contains code, data processing pipelines, and analysis notebooks for the project:
+
 ### Linguistic Bias in Football
 
 # Directory Structure
